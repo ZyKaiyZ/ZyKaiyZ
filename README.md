@@ -1,6 +1,6 @@
 
 <div align="center">
-  <img src="./src/header-terminal.gif?v=2" />
+  <img src="./src/header-terminal-v2.gif" />
 </div>
 <h2 align="center">Learning & Usage</h2>
 <div align="center">
